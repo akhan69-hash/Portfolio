@@ -16,6 +16,8 @@ Data science student at UNC Charlotte. I turn messy data into analysis people ca
 - Random Forest reached R² 0.98 on a held-out 2023 test set, with time-series cross-validation (R² 0.96) so the model never trains on the future.
 - K-Means on census demographics plus pollution surfaced high-poverty Bronx neighborhoods with elevated NO2.
 
+## More projects
+
 **[Clash Royale Battle Explorer](https://github.com/akhan69-hash/DTSC-3601)**: Streamlit and Plotly EDA app over 20,000 battles.
 
 **[Card Select](https://github.com/akhan69-hash/card-select)**: Next.js card explorer with a draggable 3D card and interactive insights charts.
